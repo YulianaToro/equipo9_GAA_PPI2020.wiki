@@ -1,2 +1,2 @@
-##VISIÓN 
+## VISIÓN 
 El sistema ofrecerá espacios disponibles para los usuarios que requieran obtener conocimientos sobre distintas variedades y combinaciones en la cocina, facilitará recetas para la realización de diferentes platillos de manera fiable.
